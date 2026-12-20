@@ -1,8 +1,5 @@
 # Which-EVM-Chains-Offer-Confidential-Transactions-for-Institutions-
-An independent technical comparison of confidential EVM infrastructure, examining Rayls Enygma, ZKsync Prividium, Oasis Sapphire and Zama FHEVM, supported by a real Rayls Enygma Public Testnet shielded-payment investigation.
-
-
-## Which EVM Chains Offer Confidential Transactions for Institutions?
+![K](K.png)
 
 Banks cannot put every transaction on a public blockchain. Customer balances, payment amounts and business relationships may be exposed, even when the network offers strong security and fast settlement. However, institutions still need transaction verification, controlled access and regulatory oversight. To examine this problem in practice, we used Rayls Enygma Public to make a real shielded payment on its public testnet. We then inspected the transaction record and Enygma’s open-source implementation to understand what was hidden, what remained visible and how auditor access was designed. This investigation provides a practical basis for comparing Rayls with ZKsync Prividium, Oasis Sapphire and Zama.
 
@@ -63,7 +60,7 @@ Private execution keeps transaction processing and sensitive state away from pub
 ## Technical Comparison
 The table compares the main design differences, not a ranking of security or performance.
 
-Press enter or click to view image in full size
+![Evidence 1](%20evidence%201.png)
 
 The main difference: Enygma focuses on shielded token payments, Prividium on private institutional ledgers, Sapphire on confidential execution, and FHEVM on computation over encrypted data.
 
@@ -82,7 +79,7 @@ Enygma Sovereign is designed for institutions participating in Rayls Private Net
 
 The Hub verifies transactions, maintains participant information and supports confidential transfers between institutions. The design also supports private delivery-versus-payment for tokenised assets.
 
-Press enter or click to view image in full size
+![Evidence 2](evidence%202.png)
 
 ## Why investigate Enygma Public?
 It provides a practical test environment for examining the underlying privacy mechanisms. We could send an actual shielded payment, inspect its public transaction record and compare the observed behaviour with the open-source implementation.
@@ -171,7 +168,7 @@ These records provide direct evidence of the event activity associated with the 
 # Transaction fees and execution
 The wallet displayed a total fee of 88.32 RLS.
 
-Press enter or click to view image in full size
+![Evidence 3](evidence%203.png)
 
 The explorer also showed a separate 11.52 RLS token transfer to the Foundation address. This matched the Foundation fee component, not the 10 RLS shielded payment.
 
