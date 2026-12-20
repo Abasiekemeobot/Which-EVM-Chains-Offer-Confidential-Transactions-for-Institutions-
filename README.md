@@ -156,7 +156,7 @@ Shielded Payment 01 Status : Success
 
 View transaction on the testnet explorer (https://testnet-explorer.rayls.com/tx/0xc5f279fc1cd12709205aae77a480a8268e48b9a166375ca54bb3be63ea55aacc)
 
-Press enter or click to view image in full size
+![Evidence 44](evidence%2044.png)
 
 # The transaction emitted:
 One PriceUsed event
@@ -278,40 +278,41 @@ For financial institutions, the choice depends on the type of confidentiality re
 Our Enygma Public investigation provides practical evidence of a successful shielded payment and source-level insight into its privacy mechanisms. It also shows why independent testing must distinguish what a protocol documents from what an investigator actually verifies.
 
 ## Frequently Asked Questions
-What is Rayls Enygma?
+
+# What is Rayls Enygma?
 Rayls Enygma is a privacy protocol designed to support confidential token transactions. It uses zero-knowledge proofs, commitments, nullifiers and encrypted notes.
 
-What is the difference between Enygma Public and Enygma Sovereign?
+# What is the difference between Enygma Public and Enygma Sovereign?
 Enygma Public brings shielded payments to the Rayls Public Chain. Enygma Sovereign is designed for institutions operating within Rayls Private Networks.
 
-Does Enygma hide transactions from auditors?
+# Does Enygma hide transactions from auditors?
 Enygma’s documented design supports authorized auditor access through encrypted view-key material. This investigation identified the relevant mechanisms in the inspected source code but did not independently demonstrate successful auditor decryption of the specific testnet payment.
 
-What is a shielded payment?
+# What is a shielded payment?
 A shielded payment is a transaction that hides selected details, such as the sender, recipient and amount, from ordinary public observers.
 
-What is a nullifier in Enygma?
+# What is a nullifier in Enygma?
 A nullifier is a value used to identify a spent note without revealing the private note itself. It helps prevent double-spending.
 
-Does Rayls Enygma use zero-knowledge proofs?
+# Does Rayls Enygma use zero-knowledge proofs?
 Yes. The inspected implementation includes Groth16 proof verification for shielded transaction conditions.
 
-What is ZKsync Prividium?
+# What is ZKsync Prividium?
 Prividium is a private, permissioned ZKsync Chain designed for institutions. It keeps transaction data off the public chain and uses proofs to verify state updates on Ethereum.
 
-What is Oasis Sapphire?
+# What is Oasis Sapphire?
 Sapphire is an EVM-compatible confidential network that uses Trusted Execution Environments to protect smart-contract state and execution.
 
-What is Zama FHEVM?
+# What is Zama FHEVM?
 Zama FHEVM is a framework for confidential smart contracts using Fully Homomorphic Encryption. It allows computation on encrypted data without first revealing the plaintext.
 
-Can confidential transactions still be audited?
+# Can confidential transactions still be audited?
 Yes. Different systems provide different oversight models, including auditor keys, permissioned access, selective disclosure and controlled decryption.
 
-Does a successful testnet transaction prove that a blockchain is secure?
+# Does a successful testnet transaction prove that a blockchain is secure?
 No. A successful transaction demonstrates that a particular operation was accepted. It does not independently prove cryptographic soundness, resistance to attacks or production readiness.
 
-Can an authorized auditor decrypt Rayls Enygma shielded payments?
+# Can an authorized auditor decrypt Rayls Enygma shielded payments?
 Rayls Enygma’s inspected source code contains mechanisms for authorized auditor access through encrypted view-key material and encrypted-note scanning. However, this investigation did not independently demonstrate successful auditor decryption of the specific testnet payment examined.
 
 ## Primary research and investigation sources
