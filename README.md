@@ -60,7 +60,7 @@ Private execution keeps transaction processing and sensitive state away from pub
 ## Technical Comparison
 The table compares the main design differences, not a ranking of security or performance.
 
-![Evidence 1](%20evidence%201.png)
+![Evidence 1](evidence%201.png)
 
 The main difference: Enygma focuses on shielded token payments, Prividium on private institutional ledgers, Sapphire on confidential execution, and FHEVM on computation over encrypted data.
 
@@ -115,6 +115,7 @@ All three EncryptedNote payloads were retrieved from the Blockscout explorer API
 Each encrypted note contained a 1,088-byte ciphertextI and a 108-byte ciphertextII.
 SHA-256 fingerprints were calculated and preserved for the encrypted payloads.
 These observations demonstrate that encrypted-note ciphertext is publicly retrievable through the explorer API. They do not demonstrate that the underlying note contents are publicly readable.
+![Transaction 1](tranx1%20(2).png)
 
 # Transaction details
 Shielded Payment 01 Status : Success
@@ -146,6 +147,8 @@ Shielded Payment 01 Status : Success
 ⦁ Explorer fee: 0.072293376 USDr
 
 ⦁ Proof size: 256 bytes
+![Shielded Payment](shielded%20payment%20(2).png)
+
 
 
 # Transaction hash
@@ -259,8 +262,7 @@ Source-code finding >> Auditor view-key recovery and encrypted-note scanning mec
 Not demonstrated >> Successful recipient or auditor decryption of this specific payment.
 
 Not established >> Whether the inspected source revision corresponds exactly to the deployed testnet bytecode.
-
-Press enter or click to view image in full size
+![Evidence Next](evidnece%20next%20.png)
 
 The strongest result is that we successfully executed a shielded payment and examined the corresponding transaction evidence. The source inspection also showed how the protocol is designed to verify payments, track spent notes and support authorized disclosure.
 
