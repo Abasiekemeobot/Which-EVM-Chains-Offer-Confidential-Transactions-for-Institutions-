@@ -175,7 +175,7 @@ The wallet displayed a total fee of 88.32 RLS.
 
 The explorer also showed a separate 11.52 RLS token transfer to the Foundation address. This matched the Foundation fee component, not the 10 RLS shielded payment.
 
-Join at 30% off
+
 The wallet displayed a proof-generation time of 3.7 seconds. My separate stopwatch measurement was approximately 2 seconds for proof generation and 40 seconds for the overall process. These measurements have different boundaries and are not controlled benchmarks.
 
 # Zero-Knowledge Proof Generation
